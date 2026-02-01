@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Books | Interstellar Bookstore</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 3D SCENE CONTAINER -->
+    <div id="scene-container"></div>
+    
+    <!-- PARTICLE BACKGROUND -->
+    <div id="particles-js"></div>
+    
+    <!-- MAIN CONTENT -->
+    <div id="main-content">
+        <div class="content-section">
+            <h2 class="section-title">Explore Our Galactic Collection</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Cosmic Chronicles</h3>
+                            <p class="book-author">by Elena Starlight</p>
+                            <p class="book-price">$24.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Quantum Tales</h3>
+                            <p class="book-author">by Dr. Orion Page</p>
+                            <p class="book-price">$29.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Stellar Legends</h3>
+                            <p class="book-author">by Nova Writer</p>
+                            <p class="book-price">$19.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1531346878377-a5be20888e57?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Galactic Archives</h3>
+                            <p class="book-author">by Arthur Cosmos</p>
+                            <p class="book-price">$27.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section" style="background: rgba(20,20,30,0.5);">
+            <h2 class="section-title">New Cosmic Arrivals</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Nebula Dreams</h3>
+                            <p class="book-author">by Celeste Moon</p>
+                            <p class="book-price">$22.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Black Hole Paradox</h3>
+                            <p class="book-author">by Stephen Quantum</p>
+                            <p class="book-price">$31.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Time Warp</h3>
+                            <p class="book-author">by Albert Relativity</p>
+                            <p class="book-price">$26.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover" style="background-image: url('https://images.unsplash.com/photo-1531346878377-a5be20888e57?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');">
+                        <div class="book-info">
+                            <h3 class="book-title">Dark Matter Secrets</h3>
+                            <p class="book-author">by Vera Cosmos</p>
+                            <p class="book-price">$28.99</p>
+                            <a href="#" class="book-btn">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section">
+            <h2 class="section-title">Reader Testimonials</h2>
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        Cosmic Books has transformed my reading experience. The selection is out of this world, and the delivery is faster than light speed!
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah J." class="author-avatar">
+                        <div class="author-info">
+                            <h4>Sarah J.</h4>
+                            <p>Interstellar Reader</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        I've discovered so many amazing authors through Cosmic Books. Their recommendations are always spot-on and take me to new dimensions.
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael T." class="author-avatar">
+                        <div class="author-info">
+                            <h4>Michael T.</h4>
+                            <p>Quantum Book Club</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        As an author, I'm thrilled to have my books featured on Cosmic Books. They truly understand and support speculative fiction.
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena K." class="author-avatar">
+                        <div class="author-info">
+                            <h4>Elena K.</h4>
+                            <p>Sci-Fi Author</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- New Satoor Book Section -->
+<div class="content-section">
+    <div class="satoor-section">
+        <h2 class="satoor-title">Satoor Book - Cosmic Quotes</h2>
+        <p style="text-align: center; color: #ccc; max-width: 800px; margin: 0 auto 30px;">
+            Discover the most beautiful quotes from our cosmic books. Words that touch the stars and take you on a journey through literary galaxies.
+        </p>
+        
+        <div class="satoor-grid">
+            <div class="satoor-card">
+                <p class="satoor-content">
+                    "The universe is not just a collection of stars, it's a story written in starlight, and we are but words in a paragraph of its infinite pages."
+                </p>
+                <div class="satoor-author">
+                    <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Layla Al-Kawniya" class="satoor-author-avatar">
+                    <div class="satoor-author-info">
+                        <h4>Layla Al-Kawniya</h4>
+                        <p>From the book "Secrets of the Galaxy"</p>
+                    </div>
+                </div>
+                <div class="satoor-tags">
+                    <span class="satoor-tag">#Philosophy</span>
+                    <span class="satoor-tag">#Universe</span>
+                    <span class="satoor-tag">#Literature</span>
+                </div>
+            </div>
+            
+            <div class="satoor-card">
+                <p class="satoor-content">
+                    "In every book we read, we discover a new universe, and every story is a portal to a parallel world where the impossible becomes possible."
+                </p>
+                <div class="satoor-author">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Noor Al-Fada" class="satoor-author-avatar">
+                    <div class="satoor-author-info">
+                        <h4>Noor Al-Fada</h4>
+                        <p>From the book "Dimensions of Reading"</p>
+                    </div>
+                </div>
+                <div class="satoor-tags">
+                    <span class="satoor-tag">#Reading</span>
+                    <span class="satoor-tag">#Fantasy</span>
+                </div>
+            </div>
+            
+            <div class="satoor-card">
+                <p class="satoor-content">
+                    "Words are the spaceships that carry us through inner galaxies, where letters turn into stars and sentences into solar systems."
+                </p>
+                <div class="satoor-author">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sky of Literature" class="satoor-author-avatar">
+                    <div class="satoor-author-info">
+                        <h4>Sky of Literature</h4>
+                        <p>From the book "The Language of Stars"</p>
+                    </div>
+                </div>
+                <div class="satoor-tags">
+                    <span class="satoor-tag">#Literature</span>
+                    <span class="satoor-tag">#Creativity</span>
+                    <span class="satoor-tag">#Writing</span>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#" class="satoor-btn">More Quotes</a>
+    </div>
+</div>
+
+        
+        <div class="content-section" style="background: rgba(20,20,30,0.5);">
+            <div class="newsletter-section">
+                <h3 class="newsletter-title">Join Our Cosmic Newsletter</h3>
+                <p class="newsletter-desc">Get the latest interstellar book releases, exclusive deals, and cosmic reading recommendations delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+ 
+    </div>
+    
+    <!-- UI OVERLAY -->
+    <div id="ui-overlay">
+        <!-- HEADER -->
+        <div id="header">
+            <div class="logo">COSMIC BOOKS</div>
+            <div id="nav-toggle">
+                <span></span>
+            </div>
+        </div>
+        
+        <!-- COMPUTER NAVIGATION -->
+        <div id="computer-nav">
+            <ul>
+                <li><a href="#" data-tooltip="Home"><i class="fas fa-home"></i></a></li>
+                <li><a href="#" data-tooltip="Explore"><i class="fas fa-compass"></i></a></li>
+                <li><a href="#" data-tooltip="Collections"><i class="fas fa-book-open"></i></a></li>
+                <li><a href="#about" data-tooltip="About"><i class="fas fa-info-circle"></i></a></li>
+                <li><a href="#" data-tooltip="Contact"><i class="fas fa-envelope"></i></a></li>
+            </ul>
+        </div>
+        
+        <!-- MOBILE NAVIGATION -->
+        <div id="navigation">
+            <a href="#">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Collections</a>
+            <a href="#about">About</a>
+            <a href="#">Contact</a>
+        </div>
+        
+        <!-- BOOK DISPLAY -->
+        <div id="book-display">
+            <h2>Book Title</h2>
+            <p>by Author Name</p>
+            <button>View Details</button>
+        </div>
+        
+        <!-- ABOUT SECTION -->
+        <div id="about-section">
+            <div id="about-content">
+                <div id="about-close"></div>
+                <h2 class="glow-text">Our Cosmic Story</h2>
+                <p class="animated-text">Founded in 2023, Cosmic Books is a celestial gateway to extraordinary literature. We curate the universe's most captivating stories, bringing together readers and writers across galaxies.</p>
+                
+                <div class="about-feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-6 16H8v-2h4v2zm3-4H8v-2h7v2zm0-4H8V8h7v2z"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3 class="glow-text">200+ Cosmic Collections</h3>
+                        <p class="animated-text">From quantum physics to alien poetry, our shelves transcend dimensions</p>
+                    </div>
+                </div>
+                
+                <div class="about-feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3 class="glow-text">Interstellar Delivery</h3>
+                        <p class="animated-text">We deliver books across the galaxy within 24 light-hours</p>
+                    </div>
+                </div>
+                
+                <div class="about-feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3 class="glow-text">5 Million Readers</h3>
+                        <p class="animated-text">Join our community of interstellar book lovers</p>
+                    </div>
+                </div>
+                
+                <p class="animated-text" style="margin-top: 40px;">Our mission is to connect readers with the most extraordinary stories from across the universe, creating a bridge between worlds through the power of literature.</p>
+            </div>
+        </div>
+    </div>
+
+ <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">COSMIC BOOKS</div>
+                <p class="footer-about">
+                    Exploring the universe one book at a time. We bring you the most extraordinary stories from across the cosmos.
+                </p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-goodreads"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> New Releases</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Bestsellers</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Collections</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Science Fiction</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Fantasy</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Space Opera</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Quantum Physics</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Alien Civilizations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Contact Us</h3>
+                <div class="footer-contact">
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Nebula Avenue, Cosmic District, Galaxy</p>
+                    <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> contact@cosmicbooks.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM (Universal Time)</p>
+                </div>
+            </div>
+        </div>
+
+      
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
